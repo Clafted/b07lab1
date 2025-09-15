@@ -1,0 +1,1 @@
+This is the first lab of CSCB07 of the Fall 2025 semester. This lab is made to familiarize students with Git, GitHub, and Java programming. The Java program being developed is Polynomial.java. This class includes functionality to add(), evaluate(), and check if a Polynomial object hasRoot().
